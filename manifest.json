@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Autotyping Bot",
+    "version": "1.0",
+    "description": "Types text automatically into an input field.",
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
